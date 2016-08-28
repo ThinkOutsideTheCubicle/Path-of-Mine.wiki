@@ -18,4 +18,4 @@
 ### 4. I have another question, how I can contact you?
 	Github itself gives the option to do a pull request, or file an issue, otherwise
 	use our blog contact form.
-[contact](https://cubesoutside.wordpress.com/contact/)
+[![Contact](https://img.shields.io/badge/blog-contact-green.svg?style=plastic)](https://cubesoutside.wordpress.com/contact/)
